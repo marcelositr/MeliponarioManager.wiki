@@ -22,7 +22,7 @@ backup-<data>-<id>/
 
 ## Criando um backup
 
-Na área **Dados**, utilize a função de backup completo e escolha um destino apropriado.
+Na área **Dados**, utilize a função de backup, o backup é criado automaticamente na área de dados da aplicação e o caminho é informado ao usuário.
 
 Recomendações:
 
